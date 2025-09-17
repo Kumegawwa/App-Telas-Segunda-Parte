@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_tela_inicial">telaInicial</string>
+    <string name="title_activity_tela_album">telaAlbum</string>
+    <string name="title_activity_tela_artista">telaArtista</string>
+    <string name="title_activity_tela_usuario">telaUsuario</string>
+</resources>
